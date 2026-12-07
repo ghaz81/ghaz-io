@@ -70,6 +70,7 @@ export default async function handler(req, res) {
         slot_id: slotId,
         mentee_name: name,
       },
+      payment_intent_data: { statement_descriptor_suffix: 'MENTORSHIP' },
     });
 
     // Create booking record in Supabase

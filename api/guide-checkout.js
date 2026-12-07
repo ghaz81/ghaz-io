@@ -30,7 +30,7 @@ export default async function handler(req, res) {
       success_url: `${process.env.SITE_URL}/guide?session_id={CHECKOUT_SESSION_ID}`,
       cancel_url: `${process.env.SITE_URL}/guide`,
       metadata: { product: GUIDE.id },
-      payment_intent_data: { metadata: { product: GUIDE.id } },
+      payment_intent_data: { metadata: { product: GUIDE.id }, statement_descriptor_suffix: 'PLAYBOOK' },
     });
 
     return res.status(200).json({ url: session.url });
