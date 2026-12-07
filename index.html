@@ -362,6 +362,13 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 .work-card p { font-size: 14px; color: var(--text-soft); line-height: 1.7; flex: 1; }
 .work-card .price { font-family: var(--font-display); font-size: 30px; font-weight: 800; margin-top: 18px; }
 .work-card .price small { font-family: var(--font-mono); font-size: 12px; font-weight: 400; color: var(--text-soft); margin-left: 4px; }
+.work-card.wide { grid-column: 1 / -1; flex-direction: row; align-items: center; gap: 28px; padding: 22px 30px; }
+.work-card.wide .wide-cover { width: 92px; border-radius: 6px; box-shadow: 0 10px 30px rgba(0,0,0,0.45); flex-shrink: 0; }
+.work-card.wide .wide-body { flex: 1; }
+.work-card.wide .wide-body .kicker { margin-bottom: 10px; }
+.work-card.wide .wide-buy { text-align: right; flex-shrink: 0; }
+.work-card.wide .price { margin-top: 0; }
+@media (max-width: 700px) { .work-card.wide { flex-direction: column; align-items: flex-start; } .work-card.wide .wide-buy { text-align: left; } }
 .work-card .go { margin-top: 20px; display: inline-flex; align-items: center; gap: 8px; color: var(--text); font-weight: 600; font-size: 14px; text-decoration: none; }
 .work-card .go i { transition: transform 0.25s; color: var(--node); }
 .work-card .go:hover i { transform: translateX(4px); }
@@ -846,6 +853,18 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
       <h3>Bytes Beyond Borders</h3>
       <p>Twelve chapters, twelve borders. For anyone building from the outside in.</p>
       <a href="https://www.amazon.sg/Bytes-Beyond-Borders-Pakistani-Expatpreneur/dp/6279450023" target="_blank" rel="noopener" class="go">Get your copy <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="work-card wide reveal" style="--d:.24s">
+      <img src="/img/guide/cover-1.jpg" alt="The Claude Content Playbook cover" class="wide-cover" loading="lazy">
+      <div class="wide-body">
+        <div class="kicker">New · PDF guide</div>
+        <h3>The Claude Content Playbook</h3>
+        <p>The playbook behind every Ghazonomics reel: how I use Claude to turn one phone clip into a finished reel, two covers and captions for three apps. 14 pages, instant download.</p>
+      </div>
+      <div class="wide-buy">
+        <div class="price">$4.99<small>/ PDF</small></div>
+        <a href="/guide" class="go">Get the playbook <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
     </div>
   </div>
 </section>
