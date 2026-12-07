@@ -6,6 +6,7 @@
 import Stripe from 'stripe';
 import { createClient } from '@supabase/supabase-js';
 import { buffer } from 'micro';
+import { GUIDE } from './_guide.js';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 const supabase = createClient(
@@ -47,6 +48,12 @@ export default async function handler(req, res) {
     switch (event.type) {
       case 'checkout.session.completed': {
   const session = event.data.object;
+
+  // PDF guide sale: notify Ghaz (and email the buyer if a verified sender is set), then stop
+  if (session.metadata?.product === GUIDE.id) {
+    await handleGuideSale(session);
+    break;
+  }
 
   // Update booking to paid
   await supabase
@@ -137,6 +144,7 @@ export default async function handler(req, res) {
 }
       case 'checkout.session.expired': {
         const session = event.data.object;
+        if (session.metadata?.product === GUIDE.id) break; // no slot to release
 
         // Mark booking as failed
         const { data: booking } = await supabase
@@ -168,4 +176,52 @@ export default async function handler(req, res) {
     console.error('Webhook handler error:', err);
     return res.status(500).json({ error: 'Webhook handler failed' });
   }
+}
+
+// ============================================
+// PDF GUIDE SALE
+// ============================================
+async function sendEmail(payload) {
+  const r = await fetch('https://api.resend.com/emails', {
+    method: 'POST',
+    headers: {
+      'Authorization': `Bearer ${process.env.RESEND_API_KEY}`,
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify(payload)
+  });
+  if (!r.ok) console.error('Resend error:', r.status, await r.text());
+}
+
+async function handleGuideSale(session) {
+  const buyer = session.customer_details?.email || 'unknown';
+  const amount = ((session.amount_total || 0) / 100).toFixed(2);
+  const link = `${process.env.SITE_URL}/api/guide-download?session_id=${session.id}`;
+
+  // Sale notification to Ghaz
+  await sendEmail({
+    from: 'Ghaz.io Sales <onboarding@resend.dev>',
+    to: 'ghazanfar.iqbal@gmail.com',
+    subject: `📘 Guide sold: $${amount} ${String(session.currency || '').toUpperCase()}`,
+    html: `<p>Someone just bought <b>${GUIDE.name}</b>.</p><p>Buyer: ${buyer}<br>Amount: $${amount}<br>Stripe session: ${session.id}</p>`
+  });
+
+  // Download email to the buyer. Resend only delivers to other people from a
+  // verified domain, so this runs only once RESEND_FROM (e.g. "Ghaz <hello@ghaz.io>") is set.
+  if (process.env.RESEND_FROM && session.customer_details?.email) {
+    await sendEmail({
+      from: process.env.RESEND_FROM,
+      to: session.customer_details.email,
+      subject: 'Your copy of The Claude Content Playbook',
+      html: `
+        <h2>Thanks for buying the playbook! 📘</h2>
+        <p>Here's your download link. Keep this email: the link works whenever you need it.</p>
+        <p><a href="${link}" style="display:inline-block;background:#b8f07a;color:#050b16;padding:12px 22px;border-radius:999px;font-weight:700;text-decoration:none">Download the PDF</a></p>
+        <p>If you use it for your next reel, tell me which chapter helped. I read every message.</p>
+        <p>Ghaz</p>
+        <p style="font-size:12px;color:#8b8fa3;margin-top:24px;">Ghazanfar Iqbal · <a href="https://ghaz.io">ghaz.io</a></p>`
+    });
+  }
+
+  console.log(`📘 Guide sale recorded: ${session.id}`);
 }
