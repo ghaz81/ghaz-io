@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>The Claude Content Playbook, $4.99 PDF by Ghaz</title>
-<meta name="description" content="The playbook behind every Ghazonomics reel: the exact system Ghaz uses with Claude to turn one phone clip into a finished reel, two covers and captions for Instagram, TikTok and YouTube Shorts. 15-page PDF, $4.99.">
+<meta name="description" content="Shoot it on your phone. Claude does the heavy lifting. The exact system Ghaz uses to turn one raw clip into a finished reel, two covers and captions for Instagram, TikTok and YouTube Shorts. 15-page PDF, $4.99.">
 <link rel="canonical" href="https://ghaz.io/guide" />
 <meta name="robots" content="index, follow" />
 <meta property="og:type" content="product" />
@@ -97,6 +97,21 @@ body { font-family: var(--font-sans); color: var(--text); line-height: 1.7; -web
 .done h2 { font-family: var(--font-display); font-size: 38px; font-weight: 800; margin-bottom: 12px; }
 .done p { font-size: 15.5px; color: var(--text-soft); line-height: 1.85; }
 .done p a { color: var(--node); }
+.demo-wrap { position: relative; max-width: 320px; justify-self: center; }
+.demo-wrap video { width: 100%; aspect-ratio: 9/16; border-radius: 16px; box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 1px var(--line-strong); display: block; background: #000; object-fit: cover; }
+.demo-wrap .tag { position: absolute; bottom: 40px; right: -14px; z-index: 2; background: var(--node); color: var(--abyss); font-family: var(--font-display); font-weight: 800; font-size: 20px; padding: 10px 16px; border-radius: 999px; box-shadow: 0 8px 30px rgba(184,240,122,0.35); }
+.demo-cap { font-family: var(--font-mono); font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 10px; }
+.proof { max-width: 1040px; margin: 0 auto; padding: 10px 48px 0; }
+.proof p { background: var(--glass); border: 1px solid var(--line); border-radius: 14px; padding: 16px 22px; font-size: 15px; color: var(--text-soft); }
+.proof a, .faq a { color: var(--node); }
+.peek3 { grid-template-columns: repeat(3, 1fr); }
+.fine-who { font-size: 13px; color: var(--text-muted); margin-top: 12px; }
+.faq { display: grid; gap: 10px; max-width: 760px; }
+.faq details { background: var(--glass); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+.faq summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+.faq p { color: var(--text-soft); font-size: 14.5px; margin-top: 10px; line-height: 1.75; }
+.final { text-align: center; padding-bottom: 70px; }
+.final h3 { margin-bottom: 6px; }
 /* FOOTER */
 .footer { text-align: center; padding: 40px; font-size: 12.5px; color: var(--text-muted); border-top: 1px solid var(--line); }
 .footer a { color: var(--sky); text-decoration: none; }
@@ -112,7 +127,8 @@ a:focus-visible, button:focus-visible, .slot-card:focus-visible { outline: 2px s
   .hero { grid-template-columns: 1fr; padding: 120px 20px 30px; gap: 36px; }
   .cover-wrap { max-width: 320px; }
   .block { padding-left: 20px; padding-right: 20px; }
-  .peek { grid-template-columns: 1fr; }
+  .peek, .peek3 { grid-template-columns: 1fr; }
+  .proof { padding-left: 20px; padding-right: 20px; }
 }
 @media (max-width: 480px) { .nav-cta { padding: 9px 16px; font-size: 12.5px; } }
 </style>
@@ -153,40 +169,50 @@ a:focus-visible, button:focus-visible, .slot-card:focus-visible { outline: 2px s
 <div id="main-content">
   <section class="hero">
     <div>
-      <div class="hero-eyebrow">The Ghazonomics playbook</div>
-      <h1>The playbook behind <em>every Ghazonomics reel.</em></h1>
-      <p class="hero-body">Every reel I post on Ghazonomics runs on the same system with Claude: research the stories and the week's funding deals, check every figure, write a 60-second script, record for an easy edit, cut from the transcript, make covers that get the tap, and write captions for Instagram, TikTok and YouTube Shorts. This is that system, written down.</p>
-      <p class="hero-body">15 pages. Every prompt is one I actually use. Every rule came from a reel that didn't work.</p>
-      <button class="btn-buy" id="btn-buy" onclick="buyGuide()">Buy the PDF for $4.99 <i class="fa-solid fa-arrow-right"></i></button>
+      <div class="hero-eyebrow">The Claude Content Playbook</div>
+      <h1>Shoot it on your phone. <em>Claude does the heavy lifting.</em></h1>
+      <p class="hero-body">The exact system I use to turn one raw clip into a finished reel, two covers and captions for Instagram, TikTok and YouTube Shorts. 15 pages of the prompts, rules and files I actually use.</p>
+      <button class="btn-buy" id="btn-buy" onclick="buyGuide()">Get the playbook, $4.99 <i class="fa-solid fa-arrow-right"></i></button>
       <div class="err" id="err">Something went wrong starting checkout. Please try again in a moment.</div>
-      <p class="fine">Secure checkout by Stripe. Instant download after payment.</p>
+      <p class="fine">Instant PDF &middot; Secure Stripe checkout &middot; Cheaper than your teh tarik habit</p>
     </div>
-    <div class="cover-wrap">
+    <div class="demo-wrap">
       <span class="tag">$4.99</span>
-      <img src="/img/guide/cover-1.jpg" alt="Cover of The Claude Content Playbook" width="909" height="1287">
+      <video src="/img/guide/demo.mp4" poster="/img/guide/demo-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="A raw phone clip, then the finished reel made with this system"></video>
+      <p class="demo-cap">Raw phone clip, then the finished reel</p>
     </div>
+  </section>
+
+  <section class="proof">
+    <p>Built by the person behind <a href="https://www.instagram.com/ghazonomics/" target="_blank" rel="noopener">Ghazonomics</a>: reels every week on three platforms, about 50K followers across his channels, and no editor on payroll.</p>
+  </section>
+
+  <section class="block">
+    <h3>You have the ideas. The production is the bottleneck.</h3>
+    <p class="who">Scripting eats an evening. Editing eats a weekend. Captions for three apps eat whatever's left. So the reel never ships.</p>
   </section>
 
   <section class="block">
     <h3>What's inside</h3>
     <div class="inside">
-      <div><b>01</b>Set up once: Projects, file creation, skills</div>
-      <div><b>02</b>The five-beat story formula</div>
-      <div><b>03</b>Research that survives the comments</div>
+      <div><b>01</b>Set Claude up once and stop re-explaining yourself</div>
+      <div><b>02</b>Turn any idea into five beats that hold attention</div>
+      <div><b>03</b>Research that survives the comments section</div>
       <div><b>04</b>A 60-second script in about 150 words</div>
-      <div><b>05</b>The retake rule for an easy edit</div>
-      <div><b>06</b>Editing from the transcript</div>
+      <div><b>05</b>The retake rule that makes the edit easy</div>
+      <div><b>06</b>Cut your video by editing the transcript</div>
       <div><b>07</b>Eight cover rules I learned the hard way</div>
-      <div><b>08</b>Captions for three apps</div>
-      <div><b>09</b>Turning it all into a Claude skill</div>
-      <div><b>10</b>Packaging what you know into a product</div>
-      <div><b>+</b>Bonus: how Claude researches the weekly funding recap</div>
+      <div><b>08</b>One brief, captions for three apps</div>
+      <div><b>09</b>Package the whole workflow into a reusable Claude skill</div>
+      <div><b>10</b>Turn what you know into a product (this page is the proof)</div>
+      <div><b>+</b>Bonus: how Claude researches my weekly funding recap</div>
     </div>
   </section>
 
   <section class="block">
     <h3>A look inside</h3>
-    <div class="peek">
+    <div class="peek peek3">
+      <img src="/img/guide/cover-1.jpg" alt="Cover of The Claude Content Playbook" loading="lazy">
       <img src="/img/guide/inside-2.jpg" alt="Contents page" loading="lazy">
       <img src="/img/guide/inside-9.jpg" alt="Cover rules page" loading="lazy">
     </div>
@@ -194,7 +220,26 @@ a:focus-visible, button:focus-visible, .slot-card:focus-visible { outline: 2px s
 
   <section class="block">
     <h3>Who made it</h3>
-    <p class="who">I'm Ghaz: ex-founder (Antler-backed), ex-Careem, ex-AWS, and the person behind <a href="https://www.instagram.com/ghazonomics/" target="_blank" rel="noopener">Ghazonomics</a>. I wrote this with Claude, and Claude also built this checkout. Claude is made by Anthropic; this guide is independent and not affiliated with Anthropic.</p>
+    <p class="who">I'm Ghaz. Ex-founder (Antler-backed), ex-Careem, ex-AWS. Ghazonomics is my side project, and this system is how I ship it every week. I wrote this guide with Claude, and Claude built this checkout too. Consider it a live demo of chapter 10.</p>
+    <p class="who fine-who">Claude is made by Anthropic. This guide is independent and not affiliated with Anthropic.</p>
+  </section>
+
+  <section class="block">
+    <h3>FAQ</h3>
+    <div class="faq">
+      <details><summary>Which Claude plan do I need?</summary><p>Projects, file creation and skills, which the guide is built on, are available on every plan, Free included (Free allows up to five projects). Claude in Chrome, used for research, is optional and needs a paid plan. Free usage limits are tighter, so a reel a week is easier on a paid plan. Plans change; the guide links to Anthropic's help centre.</p></details>
+      <details><summary>I don't post yet. Is this for me?</summary><p>If you can talk to your phone for 60 seconds, yes.</p></details>
+      <details><summary>Will my content sound like AI?</summary><p>The ideas, the face and the voice stay yours. Claude does the research, the cut list and the captions, and the guide shows you how to keep every line sounding like you.</p></details>
+      <details><summary>How do I get it?</summary><p>You download it right after checkout, and Stripe emails your receipt.</p></details>
+    </div>
+  </section>
+  <section class="block">
+    <h3>Not useful? Get your money back.</h3>
+    <p class="who">Email me at <a href="mailto:ghazanfar.iqbal@gmail.com">ghazanfar.iqbal@gmail.com</a> within 7 days of buying and I'll refund you in full.</p>
+  </section>
+
+  <section class="block final">
+    <h3>One reel a week starts with one system.</h3>
     <button class="btn-buy" onclick="buyGuide()">Get the playbook, $4.99 <i class="fa-solid fa-arrow-right"></i></button>
   </section>
 </div>
