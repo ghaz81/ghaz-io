@@ -219,7 +219,7 @@ async function handleGuideSale(session) {
     await sendEmail({
       from: process.env.RESEND_FROM,
       to: session.customer_details.email,
-      subject: 'Your copy of The Claude Content Playbook',
+      subject: 'Your copy of The AI Content Playbook',
       html: `
         <h2>Thanks for buying the playbook! 📘</h2>
         <p>Here's your download link. Keep this email: the link works whenever you need it.</p>
