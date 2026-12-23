@@ -7,6 +7,7 @@ import Stripe from 'stripe';
 import { createClient } from '@supabase/supabase-js';
 import { buffer } from 'micro';
 import { GUIDE } from './_guide.js';
+import { PITCHLENS } from './_pitchlens.js';
 
 const stripe = new Stripe(process.env.STRIPE_SECRET_KEY);
 const supabase = createClient(
@@ -52,6 +53,12 @@ export default async function handler(req, res) {
   // PDF guide sale: notify Ghaz (and email the buyer if a verified sender is set), then stop
   if (session.metadata?.product === GUIDE.id) {
     await handleGuideSale(session);
+    break;
+  }
+
+  // PitchLens deck review sale: notify Ghaz, then stop
+  if (session.metadata?.product === PITCHLENS.id) {
+    await handlePitchLensSale(session);
     break;
   }
 
@@ -144,7 +151,7 @@ export default async function handler(req, res) {
 }
       case 'checkout.session.expired': {
         const session = event.data.object;
-        if (session.metadata?.product === GUIDE.id) break; // no slot to release
+        if ([GUIDE.id, PITCHLENS.id].includes(session.metadata?.product)) break; // no slot to release
 
         // Mark booking as failed
         const { data: booking } = await supabase
@@ -224,4 +231,34 @@ async function handleGuideSale(session) {
   }
 
   console.log(`📘 Guide sale recorded: ${session.id}`);
+}
+
+// ============================================
+// PITCHLENS SALE
+// ============================================
+async function handlePitchLensSale(session) {
+  const plan = PITCHLENS.plans[session.metadata.plan];
+  const name = plan?.name || 'PitchLens';
+  const buyer = session.customer_details?.email || 'unknown';
+  const amount = ((session.amount_total || 0) / 100).toFixed(2);
+
+  await sendEmail({
+    from: 'Ghaz.io Sales <onboarding@resend.dev>',
+    to: PITCHLENS.deckEmail,
+    subject: `PitchLens order: ${name}, $${amount}`,
+    html: `<p>New order: <b>${name}</b>.</p><p>Buyer: ${buyer}<br>Amount: $${amount}<br>Stripe session: ${session.id}</p><p>They have been asked to email their deck to you. The 48 hours start when it arrives.</p>`
+  });
+
+  // Runs only once a verified sender is set, as for the guide
+  if (process.env.RESEND_FROM && session.customer_details?.email) {
+    await sendEmail({
+      from: process.env.RESEND_FROM,
+      to: session.customer_details.email,
+      reply_to: PITCHLENS.deckEmail,
+      subject: 'Send me your deck',
+      html: `<p>Thanks for your order.</p><p>Email your deck as a PDF to <a href="mailto:${PITCHLENS.deckEmail}">${PITCHLENS.deckEmail}</a>, with how much you're raising and who you're sending it to. Your review arrives within 48 hours of the deck reaching me.</p><p>Ghaz</p>`
+    });
+  }
+
+  console.log(`PitchLens sale recorded: ${session.id}`);
 }

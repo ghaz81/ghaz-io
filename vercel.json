@@ -27,6 +27,7 @@
   ],
   "rewrites": [
     { "source": "/mentorship", "destination": "/mentorship.html" },
-    { "source": "/guide", "destination": "/guide.html" }
+    { "source": "/guide", "destination": "/guide.html" },
+    { "source": "/pitchlens", "destination": "/pitchlens.html" }
   ]
 }
