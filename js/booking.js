@@ -47,7 +47,7 @@ async function loadSlots() {
       container.innerHTML = `
         <div class="slots-empty">
           <p>No slots available right now.</p>
-          <p style="margin-top: 8px;">Check back soon or <a href="mailto:ghazanfar.iqbal@gmail.com" style="color: var(--terracotta);">email me</a> to request a time.</p>
+          <p style="margin-top: 8px;">Check back soon or <a href="mailto:ghaz@ghaz.io" style="color: var(--terracotta);">email me</a> to request a time.</p>
         </div>`;
       return;
     }

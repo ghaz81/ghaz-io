@@ -21,7 +21,7 @@ function fail(res, status, message) {
     .send(`<!DOCTYPE html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <body style="font-family:system-ui,sans-serif;background:#050b16;color:#eaf4fb;display:grid;place-items:center;min-height:100vh;margin:0;padding:24px;text-align:center">
 <div><h2 style="margin:0 0 10px">${message}</h2>
-<p style="color:#a9c1d6">Bought the guide and still stuck? Email <a style="color:#b8f07a" href="mailto:ghazanfar.iqbal@gmail.com">ghazanfar.iqbal@gmail.com</a> with your receipt and I'll send it over.</p>
+<p style="color:#a9c1d6">Bought the guide and still stuck? Email <a style="color:#b8f07a" href="mailto:ghaz@ghaz.io">ghaz@ghaz.io</a> with your receipt and I'll send it over.</p>
 <p><a style="color:#b8f07a" href="/guide">Back to the guide</a></p></div></body>`);
 }
 

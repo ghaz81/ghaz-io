@@ -244,7 +244,7 @@ async function handlePitchLensSale(session) {
 
   await sendEmail({
     from: 'Ghaz.io Sales <onboarding@resend.dev>',
-    to: PITCHLENS.deckEmail,
+    to: PITCHLENS.notifyEmail,
     subject: `PitchLens order: ${name}, $${amount}`,
     html: `<p>New order: <b>${name}</b>.</p><p>Buyer: ${buyer}<br>Amount: $${amount}<br>Stripe session: ${session.id}</p><p>They have been asked to email their deck to you. The 48 hours start when it arrives.</p>`
   });

@@ -3,7 +3,9 @@
 
 export const PITCHLENS = {
   id: 'pitchlens',
-  deckEmail: 'ghazanfar.iqbal@gmail.com',
+  deckEmail: 'ghaz@ghaz.io', // public address, forwards to Gmail
+  // Order alerts go straight to Gmail: onboarding@resend.dev only delivers to the Resend account's own address
+  notifyEmail: 'ghazanfar.iqbal@gmail.com',
   plans: {
     review: {
       name: 'PitchLens deck review',
