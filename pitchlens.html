@@ -6,6 +6,7 @@
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="product">
 <meta property="og:url" content="https://ghaz.io/pitchlens">
+<meta name="theme-color" content="#050b16">
 <meta property="og:site_name" content="Ghaz.io">
 <meta property="og:title" content="See your pitch deck the way an investor will">
 <meta property="og:description" content="A scored, slide-by-slide deck review by Ghaz within 48 hours, from $79.">
@@ -15,22 +16,29 @@
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script defer src="/_vercel/insights/script.js"></script>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Figtree:wght@400;500;700;800&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Saira:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Lora:ital@1&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1530);--ink:light-dark(#141a33,#eef1ff);--soft:light-dark(#4b5270,#b9c1e4);--blue:light-dark(#2540d9,#1b2fae);--tint:light-dark(#e9edff,#18214a);--red:light-dark(#d3202f,#ff7a80);--line:light-dark(#cdd4f3,#35407a)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-.band{padding:clamp(40px,6vw,84px) max(5vw,16px)}.in{max-width:1160px;margin:auto}
-h1,h2,h3,p{margin:0}h1{font-size:clamp(36px,5.4vw,52px);line-height:1.05;font-weight:800;letter-spacing:-.02em;text-wrap:balance}
-h2{font-size:clamp(28px,3.6vw,40px);line-height:1.1;font-weight:800;letter-spacing:-.015em;text-wrap:balance}h3{font-size:20px;line-height:1.25}
-p{max-width:66ch}a{color:inherit}ol,ul{margin:0;padding-left:1.3em}li{margin:.45em 0;max-width:66ch}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 24px;border-radius:8px;font:700 17px Figtree,sans-serif;text-decoration:none;border:0;cursor:pointer}
-:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+/* Same palette, type and buttons as the home, guide and mentorship pages */
+:root{color-scheme:dark;--abyss:#050b16;--deep:#071a33;--navy:#084a81;--cobalt:#0a70b6;--sky:#26a7e0;--ice:#8fd3f4;--node:#b8f07a;--text:#eaf4fb;--text-soft:#a9c1d6;--text-muted:#7f99b1;--line:rgba(143,211,244,.14);--line-strong:rgba(143,211,244,.32);--glass:rgba(14,52,96,.35);--red:#ff8a8f;--display:Saira,Inter,sans-serif;--sans:Inter,-apple-system,BlinkMacSystemFont,sans-serif;--quote:Lora,Georgia,serif}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;color:var(--text);font:16.5px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:clip;background:var(--abyss)}
+::selection{background:var(--sky);color:var(--abyss)}
+.band{padding:clamp(48px,6vw,84px) max(5vw,20px)}.in{max-width:1160px;margin:auto}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:var(--display)}
+h1{font-size:clamp(38px,5vw,60px);line-height:1.05;font-weight:800;letter-spacing:-.025em;text-wrap:balance}
+h1 em{font-family:var(--quote);font-weight:400;font-style:italic;letter-spacing:-.01em;background:linear-gradient(100deg,var(--sky),var(--ice) 45%,var(--node));-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+h2{font-size:clamp(30px,3.8vw,44px);line-height:1.1;font-weight:800;letter-spacing:-.02em;text-wrap:balance}h3{font-size:20px;line-height:1.3;font-weight:700}
+p{max-width:66ch}a{color:inherit}ol,ul{margin:0;padding-left:1.3em}ol{padding-left:1.7em}li{margin:.45em 0;max-width:66ch}li::marker{color:var(--node);font-variant-numeric:tabular-nums}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 32px;border-radius:999px;font:700 16px var(--sans);text-decoration:none;border:0;cursor:pointer;background:var(--node);color:var(--abyss);box-shadow:0 8px 30px rgba(184,240,122,.3);transition:transform .25s,box-shadow .25s,background .25s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(184,240,122,.5);background:#c9f793}
+.btn:disabled{background:var(--text-muted);box-shadow:none;transform:none;cursor:wait}
+:focus-visible{outline:2px solid var(--node);outline-offset:3px;border-radius:6px}.btn:focus-visible,.nav-cta:focus-visible{border-radius:999px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 
-<style>.ok{background:var(--blue);color:#fff;min-height:100vh}.ok h1{margin-bottom:20px}.ok p{font-size:19px;margin-top:14px}[hidden]{display:none!important}</style>
+<style>.glow,.ok{background:radial-gradient(ellipse 80% 60% at 50% -8%,rgba(38,167,224,.45),transparent 62%),linear-gradient(180deg,#0b3f72 0%,var(--deep) 55%,var(--abyss) 100%)}.ok{min-height:100vh}.ok h1{margin-bottom:20px}.ok p{font-size:18px;margin-top:14px;color:var(--text-soft)}.ok a{color:var(--node)}[hidden]{display:none!important}</style>
 <section class="ok band" id="done" hidden><div class="in"><h1>Thank you. Now send me your deck</h1>
 <p>Email it as a PDF to <a href="mailto:ghaz@ghaz.io?subject=PitchLens%20deck">ghaz@ghaz.io</a>, using the address you paid with.</p>
 <p>Tell me how much you're raising and what kind of investor you're sending it to. Remove anything you can't share.</p>
@@ -39,18 +47,26 @@ p{max-width:66ch}a{color:inherit}ol,ul{margin:0;padding-left:1.3em}li{margin:.45
 <div id="page">
 
 <style>
-.hero{background:var(--blue);color:#fff}nav{display:flex;justify-content:space-between;gap:16px;align-items:center;margin-bottom:clamp(32px,5vw,64px);flex-wrap:wrap}nav b{font-size:21px}nav span{display:flex;gap:20px}nav a{padding:10px 0}
-.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(32px,5vw,64px);align-items:center}
-.hero p{margin:20px 0 28px;font-size:19px}.hero .btn{background:#fff;color:#1b2fae}
-.slide{background:#fff;color:#141a33;border-radius:6px;padding:clamp(20px,3vw,34px);box-shadow:14px 14px 0 #16258c;transform:rotate(1.2deg)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:14px 48px;display:flex;justify-content:space-between;align-items:center;gap:20px;background:rgba(5,11,22,.7);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border-bottom:1px solid var(--line)}
+.nav-brand{font-family:var(--display);font-size:24px;font-weight:800;letter-spacing:-.5px;text-decoration:none;white-space:nowrap}.nav-brand span{color:var(--sky)}
+.nav-id{display:flex;align-items:center;gap:14px}.nav-id b{font:600 16px var(--display);color:var(--text-soft);padding-left:14px;border-left:1px solid var(--line-strong);line-height:1.5}
+.nav-links{display:flex;gap:30px;align-items:center}.nav-links a:not(.nav-cta){color:var(--text-soft);text-decoration:none;font-size:14px;font-weight:500;padding:8px 0;transition:color .2s}.nav-links a:not(.nav-cta):hover{color:var(--node)}
+.nav-cta{background:linear-gradient(135deg,var(--sky),var(--cobalt));color:#fff;padding:10px 22px;border-radius:999px;font-size:13px;font-weight:600;line-height:1.7;text-decoration:none;white-space:nowrap;box-shadow:0 0 0 1px rgba(143,211,244,.3) inset;transition:box-shadow .25s,transform .25s}
+.nav-cta:hover{transform:translateY(-1px);box-shadow:0 0 24px rgba(38,167,224,.55),0 0 0 1px rgba(143,211,244,.5) inset}
+@media(max-width:760px){.nav{padding:12px 20px}.nav-links{gap:0}.nav-links a:not(.nav-cta){display:none}.nav-brand{font-size:22px}.nav-id{gap:10px}.nav-id b{padding-left:10px;font-size:15px}.nav-cta{padding:9px 16px;font-size:12.5px}}
+.hero{padding-top:clamp(120px,13vw,170px);padding-bottom:clamp(64px,8vw,110px)}
+.hg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(40px,5vw,64px);align-items:center}
+.hero p{margin:22px 0 30px;font-size:18px;color:var(--text-soft)}
+.slide{background:#fff;color:#0b1a30;border-radius:14px;padding:clamp(20px,3vw,34px);box-shadow:0 30px 80px rgba(0,0,0,.5),0 0 60px rgba(38,167,224,.25);transform:rotate(1.2deg);line-height:1.5}
 .slide h3{font-size:clamp(20px,2.5vw,27px);margin-bottom:18px}.slide em{font:700 24px/1.05 Caveat,cursive;color:#d3202f;display:block}
-.slide .big{font-size:clamp(40px,6vw,62px);font-weight:800;line-height:1;display:inline-block;border:4px solid #d3202f;border-radius:50%;padding:12px 22px;margin:0 0 8px -14px}
+.slide .big{font-family:var(--display);font-size:clamp(40px,6vw,62px);font-weight:800;line-height:1;display:inline-block;border:4px solid #d3202f;border-radius:50%;padding:12px 22px;margin:0 0 8px -14px}
 .slide .row{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:18px;align-items:start}.slide s{text-decoration-color:#d3202f;text-decoration-thickness:3px}
-.slide small{display:block;margin-top:20px;font-size:13px;color:#4b5270}
+.slide small{display:block;margin-top:20px;font-size:13px;color:#4b5a70}
 </style>
-<header class="hero band"><div class="in">
-<nav><b>PitchLens</b><span><a href="/">ghaz.io</a><a href="#prices">Prices</a><a href="#sample">Sample review</a></span></nav>
-<div class="hg"><div><h1>See your pitch deck the way an investor will</h1>
+<nav class="nav" aria-label="Main"><div class="nav-id"><a href="/" class="nav-brand"><span>Ghaz</span>.io</a><b>PitchLens</b></div>
+<div class="nav-links"><a href="#prices">Prices</a><a href="#sample">Sample review</a><a href="#prices" class="nav-cta">Get my deck reviewed</a></div></nav>
+<header class="hero glow band"><div class="in">
+<div class="hg"><div><h1>See your pitch deck <em>the way an investor will</em></h1>
 <p>I read your deck, score it, and tell you what would make an investor pass. You get slide-by-slide fixes within 48 hours of sending it.</p>
 <a class="btn" href="#prices">Get my deck reviewed</a></div>
 <div class="slide"><h3>Our market is huge</h3><span class="big">$12B</span><em>Whose number is this? No source.</em>
@@ -58,28 +74,29 @@ p{max-width:66ch}a{color:inherit}ol,ul{margin:0;padding-left:1.3em}li{margin:.45
 <small>Slide from a fictional startup, marked up as in the sample below.</small></div>
 </div></div></header>
 
-<style>.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(24px,5vw,64px)}.who p+p{margin-top:14px}</style>
+<style>.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(24px,5vw,64px)}.who p{color:var(--text-soft)}.who p+p{margin-top:14px}</style>
 <section class="band"><div class="in who"><h2>Reviewed by someone who has sat on both sides</h2><div>
 <p>I'm Ghaz. I co-founded AutoSahulat, which Antler backed, then worked at Careem and AWS. At AWS I worked with more than 15 venture funds and accelerators across Southeast Asia and supported hundreds of startups.</p>
 <p>I mentor and sit on selection panels at Endeavor and Founder Institute. I've pitched for money, and I've watched a lot of founders do it.</p></div></div></section>
 
-<style>.pr{background:var(--tint)}.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px;margin-top:32px}.card{background:var(--bg);border-radius:10px;padding:clamp(22px,3vw,36px);display:flex;flex-direction:column;gap:16px}.card strong{font-size:56px;line-height:1;font-weight:800}.card .btn{background:var(--blue);color:#fff;margin-top:auto}.note{margin-top:20px;color:var(--soft)}</style>
-<section class="band pr" id="prices"><div class="in"><h2>Two ways to get your deck reviewed</h2>
+<style>.deep{background:linear-gradient(180deg,var(--abyss),var(--deep) 18%,var(--deep) 82%,var(--abyss))}.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px;margin-top:36px}.card{background:var(--glass);border:1px solid var(--line-strong);border-radius:18px;padding:clamp(24px,3vw,38px);display:flex;flex-direction:column;gap:16px}.card strong{font-family:var(--display);font-size:56px;line-height:1;font-weight:800;letter-spacing:-.02em}.card ul{color:var(--text-soft);margin-bottom:10px}.card .btn{margin-top:auto}.note{margin-top:20px;color:var(--text-soft);font-size:15px}</style>
+<section class="band deep" id="prices"><div class="in"><h2>Two ways to get your deck reviewed</h2>
 <div class="pg"><div class="card"><h3>Deck review</h3><strong>$79</strong><ul><li>Score out of 100 across ten areas</li><li>Notes on every slide</li><li>Five reasons an investor might pass</li><li>Ten hard questions to prepare for</li><li>A better slide order and opening</li><li>A ranked list of what to fix first</li></ul><button class="btn" id="buy-review" data-k="review">Buy the review</button></div>
 <div class="card"><h3>Deck review and call</h3><strong>$249</strong><ul><li>Everything in the $79 review</li><li>A 30-minute video call with me</li><li>We work through the hardest questions together</li><li>Five places a month</li></ul><button class="btn" id="buy-call" data-k="call">Buy the review and call</button></div></div>
 <p class="note" id="msg" role="status">One-time payment through Stripe, in US dollars. No subscription.</p></div></section>
 
-<style>.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px;margin-top:28px;padding:0;list-style:none}.st li{margin:0;border-top:4px solid var(--blue);padding-top:16px}.st p{margin-top:6px;color:var(--soft)}</style>
+<style>.st{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:32px;margin-top:32px;padding:0;list-style:none}.st li{margin:0;border-top:3px solid;border-image:linear-gradient(90deg,var(--sky),var(--node)) 1;padding-top:18px}.st p{margin-top:6px;color:var(--text-soft)}</style>
 <section class="band"><div class="in"><h2>How it works</h2><ol class="st"><li><h3>Pay and send your deck</h3><p>After checkout you'll see where to send it. PDF works best.</p></li><li><h3>AI drafts, I review</h3><p>An AI tool prepares a first pass against my scoring criteria. I read your deck myself and edit every review.</p></li><li><h3>Get your review</h3><p>It arrives by email within 48 hours of your deck reaching me.</p></li></ol></div></section>
 
 <style>
-.sm{background:var(--tint)}.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,5vw,64px);margin-top:28px}.tot{font-size:clamp(84px,13vw,140px);font-weight:800;line-height:.9;color:var(--red);letter-spacing:-.04em}.tot small{font-size:24px;color:var(--soft);letter-spacing:0}
-.bar{display:grid;grid-template-columns:minmax(0,1fr) 34% 52px;gap:12px;align-items:center;padding:7px 0;font-size:16px}.bar i{height:12px;background:var(--line);border-radius:6px;overflow:hidden}.bar i b{display:block;height:100%;background:var(--blue)}.bar.low i b{background:var(--red)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
-.rep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(32px,4vw,56px);margin-top:48px}.rep h3{margin-bottom:12px;font-size:23px}.full{grid-column:1/-1}
+.top{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(28px,5vw,64px);margin-top:32px}.tot{font-family:var(--display);font-size:clamp(84px,13vw,140px);font-weight:800;line-height:.9;color:var(--red);letter-spacing:-.04em}.tot small{font-size:24px;color:var(--text-soft);letter-spacing:0}
+.sm p,.sm li,.bar{color:var(--text-soft)}.sm b,.op b{color:var(--text)}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 34% 52px;gap:12px;align-items:center;padding:6px 0;font-size:15.5px}.bar i{height:10px;background:var(--line);border-radius:6px;overflow:hidden}.bar i b{display:block;height:100%;border-radius:6px;background:linear-gradient(90deg,var(--cobalt),var(--sky))}.bar.low i b{background:var(--red)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+.rep{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:clamp(36px,4vw,56px);margin-top:52px}.rep h3{margin-bottom:12px;font-size:23px}.full{grid-column:1/-1}
 .sl{display:grid;grid-template-columns:150px 1fr;gap:4px 24px;padding:12px 0;border-top:1px solid var(--line)}@media(max-width:560px){.sl{grid-template-columns:1fr}}
-.op{background:var(--bg);border-radius:10px;padding:24px}.op p+p{margin-top:14px}
+.op{background:var(--glass);border:1px solid var(--line);border-radius:14px;padding:26px}.op p+p{margin-top:14px}
 </style>
-<section class="band sm" id="sample"><div class="in"><h2>A full sample review</h2><p style="margin-top:12px">Sejuk Box is a fictional startup, made up to show what you receive. It rents shared cold storage to fish sellers in Malaysian wet markets and wants to raise US$500,000.</p>
+<section class="band deep sm" id="sample"><div class="in"><h2>A full sample review</h2><p style="margin-top:12px">Sejuk Box is a fictional startup, made up to show what you receive. It rents shared cold storage to fish sellers in Malaysian wet markets and wants to raise US$500,000.</p>
 <div class="top"><div><div class="tot">58<small> / 100</small></div><h3 style="margin:22px 0 10px">Real customers, buried under a weak market story</h3><p>42 sellers pay RM180 a month, which is RM7,560 in monthly revenue. That earns a first meeting. The deck hides it on slide 7, and never explains how US$500,000 turns 42 sellers into 1,000.</p></div><div id="bars"></div></div>
 <div class="rep">
 <div class="full"><h3>Slide by slide</h3><div id="slides"></div></div>
@@ -91,14 +108,14 @@ p{max-width:66ch}a{color:inherit}ol,ul{margin:0;padding-left:1.3em}li{margin:.45
 <div class="full"><h3>What to fix first</h3><ol><li><b>Today:</b> move the 42 paying sellers to slide 1 and rewrite the opening.</li><li><b>This week:</b> add a slide with unit cost, monthly revenue per unit and payback time.</li><li><b>This week:</b> replace the US$12B figure with a bottom-up market size.</li><li><b>Before you send it:</b> tie the US$500,000 to three milestones with dates.</li><li><b>Before your first meeting:</b> win five sellers without the founder in the room, and report how it went.</li></ol></div>
 </div></div></section>
 
-<style>.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 56px;margin-top:28px}.faq p{margin-top:6px;color:var(--soft)}footer{background:var(--blue);color:#fff}footer .btn{background:#fff;color:#1b2fae;margin:24px 0 36px}footer p{font-size:15px}</style>
+<style>.faq{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:32px 56px;margin-top:32px}.faq p{margin-top:6px;color:var(--text-soft)}.end{text-align:center;background:radial-gradient(ellipse 60% 80% at 50% 100%,rgba(10,112,182,.35),transparent 70%)}.end .btn{margin:28px 0 44px}.end p{margin:auto;font-size:13.5px;color:var(--text-muted)}</style>
 <section class="band"><div class="in"><h2>Before you buy</h2><div class="faq">
 <div><h3>Will this get me funded?</h3><p>No one can promise that. It will show you the weak spots before an investor finds them.</p></div>
 <div><h3>Will you introduce me to investors?</h3><p>Introductions aren't part of this service.</p></div>
 <div><h3>Who sees my deck?</h3><p>I do, along with the AI tool I use to prepare the first draft. I won't share it with investors or anyone else. Remove anything you can't share before sending.</p></div>
 <div><h3>What stage is this for?</h3><p>Pre-seed to Series A founders who are about to raise, or whose deck isn't getting replies.</p></div>
 </div></div></section>
-<footer class="band"><div class="in"><h2>Find the weak slide before they do</h2><a class="btn" href="#prices">See prices</a><p>PitchLens by Ghazonomics. Feedback on your pitch, and not legal, financial or investment advice.</p></div></footer>
+<footer class="band end"><div class="in"><h2>Find the weak slide before they do</h2><a class="btn" href="#prices">See prices</a><p>PitchLens by Ghazonomics. Feedback on your pitch, and not legal, financial or investment advice.</p></div></footer>
 </div>
 
 <script>{
