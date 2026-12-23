@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ghaz — Startup Mentor, Angel Investor &amp; Author | Kuala Lumpur</title>
-<meta name="description" content="Ghazanfar Iqbal (Ghaz): ex-AWS Senior Investor Manager, Careem Country Head, Antler founder and author of Bytes Beyond Borders. 1:1 startup mentorship on fundraising, GTM and building across ASEAN." />
+<title>Ghaz | Startup Mentor, Pitch Deck Reviews &amp; Angel Investor</title>
+<meta name="description" content="Ghazanfar Iqbal (Ghaz): Antler-backed founder, ex-Careem and ex-AWS. Pitch deck reviews, 1:1 startup mentorship, speaking, and weekly notes on startups and AI." />
 <link rel="canonical" href="https://ghaz.io/" />
 <meta name="robots" content="index, follow" />
 <meta name="author" content="Ghazanfar Iqbal" />
@@ -14,7 +14,7 @@
 <meta property="og:site_name" content="Ghaz.io" />
 <meta property="og:locale" content="en_US" />
 <meta property="og:title" content="Ghaz — Former Founder, Unicorn &amp; Big Tech Operator, Angel Investor" />
-<meta property="og:description" content="Ex-founder (Antler), Careem &amp; AWS operator, angel investor and author of Bytes Beyond Borders. 16 years, 5 countries. Book a 1:1 or read the book." />
+<meta property="og:description" content="Antler-backed founder, ex-Careem and ex-AWS. Get your pitch deck reviewed, book a 1:1, or follow along as I build with AI." />
 <meta property="og:image" content="https://ghaz.io/og-image-v2.jpg" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -24,7 +24,7 @@
 <meta name="twitter:site" content="@GhazanfarIqbal" />
 <meta name="twitter:creator" content="@GhazanfarIqbal" />
 <meta name="twitter:title" content="Ghaz — Former Founder, Unicorn &amp; Big Tech Operator, Angel Investor" />
-<meta name="twitter:description" content="Ex-founder (Antler), Careem &amp; AWS operator, angel investor and author of Bytes Beyond Borders. 16 years, 5 countries. Book a 1:1 or read the book." />
+<meta name="twitter:description" content="Antler-backed founder, ex-Careem and ex-AWS. Get your pitch deck reviewed, book a 1:1, or follow along as I build with AI." />
 <meta name="twitter:image" content="https://ghaz.io/og-image-v2.jpg" />
 
 <script type="application/ld+json">
@@ -60,6 +60,7 @@
         "https://www.linkedin.com/in/ghazanfar-iqbal/",
         "https://x.com/GhazanfarIqbal",
         "https://www.instagram.com/ghazonomics/",
+        "https://www.instagram.com/ghazbuilds/",
         "https://www.instagram.com/ghazanfar.iqbal/",
         "https://www.tiktok.com/@ghazonomics",
         "https://www.youtube.com/@ghazonomics",
@@ -95,6 +96,21 @@
       "offers": {
         "@type": "Offer",
         "price": "350",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "PitchLens pitch deck review",
+      "url": "https://ghaz.io/pitchlens",
+      "provider": {
+        "@id": "https://ghaz.io/#ghaz"
+      },
+      "areaServed": "Worldwide",
+      "description": "A scored, slide-by-slide pitch deck review by Ghaz within 48 hours.",
+      "offers": {
+        "@type": "Offer",
+        "price": "79",
         "priceCurrency": "USD"
       }
     }
@@ -186,15 +202,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 .btn-ghost:hover { border-color: var(--node); color: var(--node); }
 
 .hero-visual { display: flex; justify-content: center; align-items: center; perspective: 1200px; }
-.book-3d { position: relative; transform: rotateY(-14deg) rotateX(4deg); transition: transform 0.6s cubic-bezier(.2,.8,.2,1); transform-style: preserve-3d; animation: floaty 7s ease-in-out infinite; }
-.book-3d:hover { transform: rotateY(-4deg) rotateX(2deg); }
-.book-3d::before { content: ''; position: absolute; inset: -18% -22%; background: radial-gradient(circle, rgba(38,167,224,0.55), rgba(184,240,122,0.12) 45%, transparent 70%); filter: blur(30px); z-index: -1; }
-.book-3d img { width: 330px; height: auto; border-radius: 3px 10px 10px 3px; box-shadow: -2px 0 0 rgba(255,255,255,0.15) inset, 24px 30px 60px rgba(0,0,0,0.55), 0 0 0 1px rgba(143,211,244,0.18); }
-.book-3d .spine { position: absolute; left: 0; top: 0; bottom: 0; width: 14px; background: linear-gradient(90deg, rgba(0,0,0,0.35), rgba(255,255,255,0.12), transparent); border-radius: 3px 0 0 3px; pointer-events: none; }
-.book-badge { position: absolute; right: -28px; bottom: 40px; background: rgba(5,11,22,0.8); border: 1px solid var(--line-strong); backdrop-filter: blur(10px); padding: 10px 16px; border-radius: 12px; font-size: 12px; color: var(--text-soft); display: flex; align-items: center; gap: 10px; transform: translateZ(40px); }
-.book-badge i { color: var(--node); }
-.book-badge strong { color: var(--text); display: block; font-size: 13px; }
-@keyframes floaty { 0%,100% { translate: 0 0; } 50% { translate: 0 -12px; } }
+.hero-photo { position: relative; width: min(100%, 420px); padding: 2px; border-radius: 24px; background: linear-gradient(160deg, var(--sky), transparent 45%, transparent 60%, var(--node)); box-shadow: 0 30px 80px rgba(0,0,0,0.5); }
+.hero-photo img { width: 100%; height: auto; border-radius: 22px; }
 
 .scroll-cue { position: absolute; left: 50%; bottom: 26px; transform: translateX(-50%); z-index: 3; color: var(--text-muted); font-family: var(--font-mono); font-size: 10px; letter-spacing: 3px; text-transform: uppercase; display: flex; flex-direction: column; align-items: center; gap: 8px; text-decoration: none; }
 .scroll-cue span { width: 1px; height: 36px; background: linear-gradient(var(--node), transparent); animation: drip 2s ease-in-out infinite; }
@@ -291,7 +300,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 .book-sub { font-family: var(--font-display); font-size: 18px; font-weight: 600; color: var(--ice); margin-bottom: 36px; }
 .book-excerpt { font-family: var(--font-quote); font-size: 21px; font-style: italic; line-height: 1.65; color: rgba(234,244,251,0.9); max-width: 700px; margin-bottom: 20px; position: relative; padding-left: 34px; }
 .book-excerpt::before { content: '\201C'; position: absolute; left: -6px; top: -18px; font-size: 72px; color: var(--node); font-family: var(--font-quote); line-height: 1; text-shadow: 0 0 20px var(--node-glow); }
-.book-cover-side { position: sticky; top: 110px; }
+.book-cover-side { position: static; }
 .book-cover-side img { width: 100%; border-radius: 3px 10px 10px 3px; box-shadow: 0 30px 60px rgba(0,0,0,0.5), 0 0 60px rgba(38,167,224,0.25); }
 .book-themes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; grid-column: 1 / -1; }
 .theme-card { background: rgba(5,11,22,0.38); border: 1px solid rgba(143,211,244,0.16); border-radius: var(--radius); padding: 26px; transition: all 0.3s; backdrop-filter: blur(10px); }
@@ -306,13 +315,22 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 .btn-outline-light { border: 1.5px solid rgba(234,244,251,0.3); color: var(--text); padding: 13px 26px; border-radius: 999px; font-weight: 500; font-size: 14.5px; text-decoration: none; transition: all 0.25s; display: inline-flex; align-items: center; gap: 10px; }
 .btn-outline-light:hover { border-color: var(--ice); background: rgba(143,211,244,0.08); }
 
-/* GHAZONOMICS */
-.pillar-row { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; margin-top: 8px; }
-.pillar { background: var(--glass); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px 14px; text-align: center; transition: all 0.3s; }
-.pillar:hover { border-color: rgba(184,240,122,0.45); transform: translateY(-4px); box-shadow: 0 0 30px rgba(184,240,122,0.08); }
-.pillar i { font-size: 24px; margin-bottom: 14px; color: var(--sky); transition: color 0.3s, text-shadow 0.3s; }
-.pillar:hover i { color: var(--node); text-shadow: 0 0 18px var(--node-glow); }
-.pillar h4 { font-family: var(--font-display); font-size: 14px; font-weight: 700; letter-spacing: 0.3px; }
+/* CONTENT */
+.channel-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.channel-card { background: var(--glass); border: 1px solid var(--line); border-radius: 18px; padding: 36px 34px; display: flex; flex-direction: column; gap: 14px; transition: border-color 0.3s; }
+.channel-card:hover { border-color: var(--line-strong); }
+.channel-card .kicker { font-family: var(--font-mono); font-size: 12px; color: var(--node); }
+.channel-card h3 { font-family: var(--font-display); font-size: 26px; font-weight: 800; line-height: 1.15; letter-spacing: -0.4px; }
+.channel-card p { font-size: 15.5px; color: var(--text-soft); flex: 1; }
+.channel-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; }
+.chapters-fold, .book-readers { grid-column: 1 / -1; }
+.chapters-fold { margin-top: 28px; }
+.chapters-fold summary { cursor: pointer; font-weight: 600; font-size: 15px; color: var(--text); list-style: none; display: inline-flex; align-items: center; gap: 10px; padding: 12px 0; }
+.chapters-fold summary::-webkit-details-marker { display: none; }
+.chapters-fold summary i { color: var(--node); font-size: 12px; transition: transform 0.25s; }
+.chapters-fold[open] summary i { transform: rotate(180deg); }
+.chapters-fold .chapters-grid { margin-top: 16px; }
+.chapters-fold .reveal { opacity: 1; transform: none; }
 
 /* TRACK RECORD */
 .numbers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
@@ -425,10 +443,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
   .mobile-menu a:hover { background: rgba(38,167,224,0.12); }
   .hero { grid-template-columns: 1fr; padding: 100px 20px 80px; gap: 36px; text-align: left; }
   .hero-visual { order: -1; padding-top: 10px; }
-  .book-3d { transform: rotateY(-8deg); }
-  .book-3d img { width: 210px; }
-  .book-badge { position: relative; right: auto; bottom: auto; transform: none; width: max-content; margin: 16px auto 0; padding: 8px 12px; font-size: 11px; }
-  .book-3d .spine { display: none; }
+  .hero-photo { width: 210px; }
+  .hero-visual { justify-content: flex-start; }
   .scroll-cue { display: none; }
   .beach-banner { height: 280px; }
   .beach-banner .overlay { padding: 24px 20px; }
@@ -448,21 +464,21 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
   .book-inner { grid-template-columns: 1fr; gap: 0; }
   .book-cover-side { display: none; }
   .book-themes { grid-template-columns: 1fr; }
-  .pillar-row { grid-template-columns: repeat(3, 1fr); }
   .numbers-grid { grid-template-columns: 1fr 1fr; }
   .num-card { padding: 24px 20px; }
   .num-card .big { font-size: 40px; }
-  .praise-grid, .reader-quotes { grid-template-columns: 1fr; }
+  .praise-grid, .reader-quotes, .channel-grid { grid-template-columns: 1fr; }
+  .channel-card { padding: 28px 22px; }
   .reader-band { grid-template-columns: 1fr; gap: 24px; margin-top: 40px; }
   .reader-score { position: static; }
   .reader-score .tally { font-size: 72px; }
   .mentor-callout { padding: 30px 24px; margin-top: 48px; }
+  .footer-links { flex-wrap: wrap; justify-content: center; }
   .footer { flex-direction: column; text-align: center; padding: 30px 20px; }
 }
 @media (max-width: 520px) {
   .chapters-grid { grid-template-columns: 1fr; }
   .numbers-grid, .work-grid { grid-template-columns: 1fr; }
-  .pillar-row { grid-template-columns: 1fr 1fr; }
   .photo-strip-inner { grid-template-columns: 1fr; }
   .photo-strip figure, .photo-strip figure:last-child { height: 220px; }
   .nav-cta .long { display: none; }
@@ -481,27 +497,28 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 <nav class="nav" id="nav">
   <a href="#" class="nav-brand"><span>Ghaz</span>.io</a>
   <div class="nav-links">
+    <a href="#work">Work With Me</a>
     <a href="#about">About</a>
     <a href="#journey">Journey</a>
-    <a href="#book">Book</a>
     <a href="#praise">Praise</a>
-    <a href="#ghazonomics">Ghazonomics</a>
-    <a href="#work">Work With Me</a>
+    <a href="#content">Content</a>
+    <a href="#book">Book</a>
     <a href="#connect">Connect</a>
   </div>
   <div class="nav-right">
-    <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener" class="nav-cta">Get the Book<span class="long"> →</span></a>
+    <a href="/pitchlens" class="nav-cta">Review my deck</a>
     <button class="nav-toggle" id="nav-toggle" aria-label="Open menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
   </div>
 </nav>
 <div class="mobile-menu" id="mobile-menu">
+  <a href="#work">Work With Me</a>
   <a href="#about">About</a>
   <a href="#journey">Journey</a>
-  <a href="#book">Book</a>
   <a href="#praise">Praise</a>
-  <a href="#ghazonomics">Ghazonomics</a>
-  <a href="#work">Work With Me</a>
+  <a href="#content">Content</a>
+  <a href="#book">Book</a>
   <a href="#connect">Connect</a>
+  <a href="/pitchlens">Pitch deck review</a>
   <a href="/mentorship">Book a 1:1</a>
 </div>
 
@@ -517,34 +534,58 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
         <span class="tagline grad-text">And yet... the story continues.</span>
       </h1>
       <p class="hero-body reveal" style="--d:.16s">
-        I'm <strong>Ghazanfar Iqbal</strong>. Most people call me Ghaz. Ghazanfar means "lion" in Arabic,
-        and I never thought much of it until I was building a startup in the shadow of Singapore's
-        Merlion, half lion, half fish, a long way from Multan.<br><br>
-        Since then I've founded a company, scaled a business inside a unicorn, worked alongside
-        Southeast Asia's top VCs, and backed founders with my own money. <strong>Sixteen years, five countries.</strong>
-        I wrote a book about what that road actually looked like, including the parts that never make it onto LinkedIn.
+        I started a company, scaled a business inside a unicorn, and spent three years at AWS working with
+        Southeast Asia's top VCs and the founders they back. <strong>Sixteen years, five countries.</strong><br><br>
+        Now I help founders get ready to raise, build with AI in public, and write about where the money goes.
       </p>
-      <div class="hero-quote reveal" style="--d:.24s">
-        "What is behind you is safe. What lies ahead is where you're meant to be."
-      </div>
-      <div class="hero-buttons reveal" style="--d:.32s">
-        <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener" class="btn-primary">
-          <i class="fa-solid fa-book-open"></i> Read the Book
-        </a>
-        <a href="/mentorship" class="btn-ghost"><i class="fa-solid fa-calendar-check"></i> Book a 1:1 — $350</a>
-        <a href="#about" class="btn-ghost">My Story <i class="fa-solid fa-arrow-down"></i></a>
+      <div class="hero-buttons reveal" style="--d:.24s">
+        <a href="/pitchlens" class="btn-primary"><i class="fa-solid fa-magnifying-glass-chart"></i> Get your deck reviewed</a>
+        <a href="/mentorship" class="btn-ghost"><i class="fa-solid fa-calendar-check"></i> Book a 1:1</a>
+        <a href="#about" class="btn-ghost">My story <i class="fa-solid fa-arrow-down"></i></a>
       </div>
     </div>
     <div class="hero-visual reveal" style="--d:.2s">
-      <div class="book-3d" id="book3d">
-        <img src="book-cover.png" alt="Bytes Beyond Borders book cover by Ghazanfar Iqbal">
-        <div class="spine"></div>
-        <div class="book-badge"><i class="fa-brands fa-amazon"></i><div><strong>Out now</strong>Paperback &amp; Kindle</div></div>
-      </div>
+      <div class="hero-photo"><img src="headshot-hero.jpg" width="860" height="1000" alt="Ghazanfar Iqbal, known as Ghaz"></div>
     </div>
   </section>
-  <a href="#story" class="scroll-cue" aria-label="Scroll down">Scroll<span></span></a>
+  <a href="#work" class="scroll-cue" aria-label="Scroll down">Scroll<span></span></a>
 </header>
+
+<!-- WORK WITH ME -->
+<section class="section" id="work">
+  <div class="section-label reveal">Work With Me</div>
+  <h2 class="section-heading reveal">Raising, Stuck, <span class="grad-text">or Building?</span></h2>
+  <p class="section-lead reveal">Pick whatever fits where you are right now.</p>
+  <div class="work-grid">
+    <div class="work-card featured reveal">
+      <div class="kicker">New · PitchLens</div>
+      <h3>Pitch deck review</h3>
+      <p>See your deck the way an investor will: a score, notes on every slide and the hard questions to prepare for. Within 48 hours of sending it.</p>
+      <div class="price">$79</div>
+      <a href="/pitchlens" class="go">Get my deck reviewed <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="work-card reveal" style="--d:.06s">
+      <div class="kicker">1:1 Mentorship</div>
+      <h3>An hour, just us</h3>
+      <p>Your startup, fundraising, go-to-market, entering new markets, or your next career move.</p>
+      <div class="price">$350<small>/ 60 min</small></div>
+      <a href="/mentorship" class="go">Book a session <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="work-card reveal" style="--d:.12s">
+      <div class="kicker">PDF guide</div>
+      <h3>The Claude Content Playbook</h3>
+      <p>How I turn one phone clip into a finished reel, covers and captions for three apps. 15 pages, instant download.</p>
+      <div class="price">$4.99</div>
+      <a href="/guide" class="go">Get the playbook <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+    <div class="work-card reveal" style="--d:.18s">
+      <div class="kicker">Speaking &amp; Panels</div>
+      <h3>On your stage</h3>
+      <p>Keynotes, moderation and judging on startups, AI and building across borders. Recent stages include the Hult Prize, Harvard's HSIL Hackathon and AI Malaysia Takeover.</p>
+      <a href="https://www.linkedin.com/in/ghazanfar-iqbal/" target="_blank" rel="noopener" class="go">Invite me to speak <i class="fa-solid fa-arrow-right"></i></a>
+    </div>
+  </div>
+</section>
 
 <!-- BEACH BANNER — Ganz Beach, from Chapter 1 -->
 <div class="beach-banner" id="story">
@@ -563,10 +604,12 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
   <h2 class="section-heading reveal">From Pakistan to Southeast Asia,<br><span class="grad-text">Still Building</span></h2>
   <div class="about-grid">
     <div class="about-photo reveal">
-      <div class="photo-frame"><img src="headshot.jpg" alt="Ghazanfar Iqbal — Ghaz"></div>
+      <div class="photo-frame"><img src="ghaz-on-stage.jpg" alt="Ghaz moderating a panel at AWS Unicorn Day 2025"></div>
       <div class="photo-tag"><i class="fa-solid fa-location-dot"></i> Multan → Singapore → Kuala Lumpur</div>
     </div>
     <div class="about-narrative reveal" style="--d:.1s">
+      <p>Ghazanfar means "lion" in Arabic. I never thought much of it until I was building a startup in the shadow of Singapore's Merlion, half lion, half fish, a long way from Multan.</p>
+
       <p>Born in <strong>Gujranwala</strong>, raised and schooled in <strong>Multan</strong>, Pakistan. I started my career from the ground up. Early roles taught me resilience, hustle, and the power of reinvention. I've never had a linear path, and that's become the story itself.</p>
 
       <p>I was one of <strong>7 people picked from 36,000</strong> Telenor employees across 13 countries for its global innovation program, incubated across Oslo, Bangkok, and Singapore. From there I co-founded <strong>AutoSahulat</strong> through Antler, the first Pakistani startup they ever funded. The venture faced unexpected challenges that ultimately led to an exit, but it gave me lessons no MBA ever could.</p>
@@ -597,7 +640,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
       <div class="stat-row">
         <div class="stat-box"><div class="num grad-text" data-count="16" data-suffix="+">16+</div><div class="label">Years Building</div></div>
         <div class="stat-box"><div class="num grad-text" data-count="5">5</div><div class="label">Countries</div></div>
-        <div class="stat-box"><div class="num grad-text" data-count="12">12</div><div class="label">Chapters</div></div>
+        <div class="stat-box"><div class="num grad-text" data-count="15" data-suffix="+">15+</div><div class="label">VC Partners</div></div>
         <div class="stat-box"><div class="num grad-text">∞</div><div class="label">"And Yet"s</div></div>
       </div>
     </div>
@@ -681,24 +724,68 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
   </div>
 </section>
 
-<!-- CHAPTERS -->
-<section class="section" id="chapters">
-  <div class="section-label reveal">The Chapters</div>
-  <h2 class="section-heading reveal">12 Borders, <span class="grad-text">12 Lessons</span></h2>
-  <p class="section-lead reveal">Twelve chapters on building a company, finding your voice and starting over far from home.</p>
-  <div class="chapters-grid">
-    <div class="chapter-card reveal"><div class="chapter-num">01</div><h4>Outside In</h4><p>The Arabian Sea, strangers at dawn, and the border that bisects you from within.</p></div>
-    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">02</div><h4>Embrace Your Inner Mirasi</h4><p>The art of storytelling as a survival skill, from oral traditions to boardrooms.</p></div>
-    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">03</div><h4>Tell Stories</h4><p>Personal branding isn't marketing. It's the courage to be seen as you actually are.</p></div>
-    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">04</div><h4>Seek Out the Forbidden</h4><p>The things no one will teach you because they're uncomfortable or culturally taboo.</p></div>
-    <div class="chapter-card reveal"><div class="chapter-num">05</div><h4>Cry in the Car</h4><p>On vulnerability, masculinity, and the strength it takes to feel things fully.</p></div>
-    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">06</div><h4>Balance Tradition and Innovation</h4><p>The tension between where you come from and where you're headed, and why both matter.</p></div>
-    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">07</div><h4>Expect Chaos</h4><p>The bigger the wave, the deeper we must dive, as in business.</p></div>
-    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">08</div><h4>Pour Tea</h4><p>The power of service, showing up, and being generous before you need anything in return.</p></div>
-    <div class="chapter-card reveal"><div class="chapter-num">09</div><h4>Be Generous</h4><p>Giving first, in business and in life, and why it pays back slowly.</p></div>
-    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">10</div><h4>Bring People to the Courtyard</h4><p>Building communities and making room for the right people to meet.</p></div>
-    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">11</div><h4>Know Your Exits</h4><p>The fine line between adaptability and perseverance. When to stay. When to go.</p></div>
-    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">12</div><h4>Inside Out</h4><p>Singapore's Merlion, the elephant-ant duality, and what lies ahead where you're meant to be.</p></div>
+</div>
+
+
+<div class="photo-strip" style="padding-top: 4px;">
+  <div class="photo-strip-inner">
+    <figure class="reveal"><img src="vc-panel-5b-aum.jpg" alt="Venture capital panel with 500 Global, Monk's Hill, RHL Ventures, Qualgro and Gobi Partners — total AUM $5B" loading="lazy"><figcaption>Total AUM $5B VC Panel</figcaption></figure>
+    <figure class="reveal" style="--d:.08s"><img src="endeavor-awards.jpeg" alt="AWS Unicorn Day 2025 — Panel Moderator" loading="lazy"><figcaption>AWS Unicorn Day 2025 — Panel Moderator</figcaption></figure>
+    <figure class="reveal" style="--d:.16s"><img src="greet-and-grow-jakarta.jpg" alt="Greet and Grow VC event in Jakarta" loading="lazy"><figcaption>Greet and Grow VC Event Jakarta</figcaption></figure>
+    <figure class="reveal" style="--d:.24s"><img src="kurta-aws-pakistan.jpeg" alt="Founders Meetup Lahore — Keynote" loading="lazy"><figcaption>Founders Meetup Lahore — Keynote</figcaption></figure>
+    <figure class="reveal" style="--d:.32s"><img src="stripe-vercel-panel.jpg" alt="AI, Payments &amp; Frontend panel with executives from Stripe and Vercel in Zadar, Croatia" loading="lazy"><figcaption>AI, Payments &amp; Frontend — with Stripe &amp; Vercel, Zadar, Croatia</figcaption></figure>
+  </div>
+  <div class="photo-strip-caption">Building ecosystems across borders: Palo Alto · Kuala Lumpur · Jakarta · Lahore · Zadar</div>
+</div>
+
+<!-- WHAT PEOPLE SAY -->
+<section class="section" id="praise">
+  <div class="section-label reveal">What People Say</div>
+  <h2 class="section-heading reveal">In Their <span class="grad-text">Words</span></h2>
+  <p class="section-lead reveal">From founders, colleagues and mentors who've worked alongside me.</p>
+  <div class="praise-grid">
+    <figure class="quote-card reveal">
+      <blockquote>Ghaz is the kind of ecosystem builder every region needs. The startup community across Southeast Asia is stronger thanks to his leadership and his generosity toward founders.</blockquote>
+      <figcaption class="who"><span class="avatar"><img src="img/testimonials/javier-ruiz-jimenez.jpg" alt="Javier Ruiz Jimenez" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Javier Ruiz Jimenez</strong><span>Exited SaaS founder, investor &amp; board advisor</span></div></figcaption>
+    </figure>
+    <figure class="quote-card reveal" style="--d:.06s">
+      <blockquote>One of the boldest and most creative professionals I've had the opportunity to collaborate with.</blockquote>
+      <figcaption class="who"><span class="avatar"><img src="img/testimonials/zainab-jalali.jpg" alt="Zainab Jalali" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Zainab Jalali</strong><span>Worked with Ghaz at Careem</span></div></figcaption>
+    </figure>
+    <figure class="quote-card reveal" style="--d:.12s">
+      <blockquote>Ghazanfar has a unique ability to communicate and connect with people.</blockquote>
+      <figcaption class="who"><span class="avatar"><img src="img/testimonials/gayle-lee.jpg" alt="Gayle Lee" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Gayle Lee</strong><span>Mentor, Telenor Ignite</span></div></figcaption>
+    </figure>
+  </div>
+  <p class="praise-more reveal"><a href="https://www.linkedin.com/in/ghazanfar-iqbal/details/recommendations/" target="_blank" rel="noopener">All recommendations on LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
+
+</section>
+
+<!-- CONTENT -->
+<div class="band band-ocean">
+<section class="section" id="content">
+  <div class="section-label reveal">Follow Along</div>
+  <h2 class="section-heading reveal">Two Channels, <span class="grad-text">One Curious Human</span></h2>
+  <p class="section-lead reveal">One follows the money. The other shows what you can build with AI.</p>
+  <div class="channel-grid" id="ghazonomics">
+    <div class="channel-card reveal">
+      <div class="kicker">Ghazonomics</div>
+      <h3>Startups, funding and the people behind them</h3>
+      <p>Every week I cover who raised, what it means and where AI and tech are heading. Global, with an eye on Southeast Asia and Pakistan.</p>
+      <div class="channel-links">
+        <a href="https://www.instagram.com/ghazonomics/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-instagram"></i> Instagram</a>
+        <a href="https://www.tiktok.com/@ghazonomics" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-tiktok"></i> TikTok</a>
+        <a href="https://www.youtube.com/@ghazonomics" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-youtube"></i> YouTube</a>
+      </div>
+    </div>
+    <div class="channel-card reveal" style="--d:.08s">
+      <div class="kicker">New · Ghazbuilds</div>
+      <h3>Building with AI, in public</h3>
+      <p>AI tools for founders, shown step by step. Every reel is drawn, voiced and edited by AI. No camera, no editor.</p>
+      <div class="channel-links">
+        <a href="https://www.instagram.com/ghazbuilds/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-instagram"></i> @ghazbuilds</a>
+      </div>
+    </div>
   </div>
 </section>
 </div>
@@ -732,48 +819,29 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
       <div class="theme-card reveal" style="--d:.06s"><div class="theme-icon"><i class="fa-solid fa-seedling"></i></div><h4>Ecosystem Thinking</h4><p>Bring people to the courtyard. One person can get a community started, in Lahore, Singapore or KL.</p></div>
       <div class="theme-card reveal" style="--d:.12s"><div class="theme-icon"><i class="fa-solid fa-heart-pulse"></i></div><h4>The Human Spirit</h4><p>The moments that begin with "And yet...", when the story should have ended and didn't.</p></div>
     </div>
+    <details class="chapters-fold">
+      <summary>See all 12 chapters <i class="fa-solid fa-chevron-down"></i></summary>
+  <div class="chapters-grid">
+    <div class="chapter-card reveal"><div class="chapter-num">01</div><h4>Outside In</h4><p>The Arabian Sea, strangers at dawn, and the border that bisects you from within.</p></div>
+    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">02</div><h4>Embrace Your Inner Mirasi</h4><p>The art of storytelling as a survival skill, from oral traditions to boardrooms.</p></div>
+    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">03</div><h4>Tell Stories</h4><p>Personal branding isn't marketing. It's the courage to be seen as you actually are.</p></div>
+    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">04</div><h4>Seek Out the Forbidden</h4><p>The things no one will teach you because they're uncomfortable or culturally taboo.</p></div>
+    <div class="chapter-card reveal"><div class="chapter-num">05</div><h4>Cry in the Car</h4><p>On vulnerability, masculinity, and the strength it takes to feel things fully.</p></div>
+    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">06</div><h4>Balance Tradition and Innovation</h4><p>The tension between where you come from and where you're headed, and why both matter.</p></div>
+    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">07</div><h4>Expect Chaos</h4><p>The bigger the wave, the deeper we must dive, as in business.</p></div>
+    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">08</div><h4>Pour Tea</h4><p>The power of service, showing up, and being generous before you need anything in return.</p></div>
+    <div class="chapter-card reveal"><div class="chapter-num">09</div><h4>Be Generous</h4><p>Giving first, in business and in life, and why it pays back slowly.</p></div>
+    <div class="chapter-card reveal" style="--d:.05s"><div class="chapter-num">10</div><h4>Bring People to the Courtyard</h4><p>Building communities and making room for the right people to meet.</p></div>
+    <div class="chapter-card reveal" style="--d:.1s"><div class="chapter-num">11</div><h4>Know Your Exits</h4><p>The fine line between adaptability and perseverance. When to stay. When to go.</p></div>
+    <div class="chapter-card reveal" style="--d:.15s"><div class="chapter-num">12</div><h4>Inside Out</h4><p>Singapore's Merlion, the elephant-ant duality, and what lies ahead where you're meant to be.</p></div>
+  </div>
+    </details>
     <div class="book-buy reveal">
       <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener" class="btn-node"><i class="fa-brands fa-amazon"></i> Paperback (Amazon US)</a>
       <a href="https://www.amazon.com/dp/B0D1KWWW6Z" target="_blank" rel="noopener" class="btn-outline-light"><i class="fa-solid fa-tablet-screen-button"></i> Kindle Edition</a>
       <a href="https://www.amazon.sg/dp/6279450023" target="_blank" rel="noopener" class="btn-outline-light"><i class="fa-brands fa-amazon"></i> Paperback (Amazon SG)</a>
     </div>
-  </div>
-</div>
-
-<!-- SECOND PHOTO STRIP -->
-<div class="photo-strip" style="padding-top: 4px;">
-  <div class="photo-strip-inner">
-    <figure class="reveal"><img src="vc-panel-5b-aum.jpg" alt="Venture capital panel with 500 Global, Monk's Hill, RHL Ventures, Qualgro and Gobi Partners — total AUM $5B" loading="lazy"><figcaption>Total AUM $5B VC Panel</figcaption></figure>
-    <figure class="reveal" style="--d:.08s"><img src="endeavor-awards.jpeg" alt="AWS Unicorn Day 2025 — Panel Moderator" loading="lazy"><figcaption>AWS Unicorn Day 2025 — Panel Moderator</figcaption></figure>
-    <figure class="reveal" style="--d:.16s"><img src="greet-and-grow-jakarta.jpg" alt="Greet and Grow VC event in Jakarta" loading="lazy"><figcaption>Greet and Grow VC Event Jakarta</figcaption></figure>
-    <figure class="reveal" style="--d:.24s"><img src="kurta-aws-pakistan.jpeg" alt="Founders Meetup Lahore — Keynote" loading="lazy"><figcaption>Founders Meetup Lahore — Keynote</figcaption></figure>
-    <figure class="reveal" style="--d:.32s"><img src="stripe-vercel-panel.jpg" alt="AI, Payments &amp; Frontend panel with executives from Stripe and Vercel in Zadar, Croatia" loading="lazy"><figcaption>AI, Payments &amp; Frontend — with Stripe &amp; Vercel, Zadar, Croatia</figcaption></figure>
-  </div>
-  <div class="photo-strip-caption">Building ecosystems across borders: Palo Alto · Kuala Lumpur · Jakarta · Lahore · Zadar</div>
-</div>
-
-<!-- WHAT PEOPLE SAY -->
-<section class="section" id="praise">
-  <div class="section-label reveal">What People Say</div>
-  <h2 class="section-heading reveal">In Their <span class="grad-text">Words</span></h2>
-  <p class="section-lead reveal">From founders, colleagues and mentors who've worked alongside me, and readers of the book.</p>
-  <div class="praise-grid">
-    <figure class="quote-card reveal">
-      <blockquote>Ghaz is the kind of ecosystem builder every region needs. The startup community across Southeast Asia is stronger thanks to his leadership and his generosity toward founders.</blockquote>
-      <figcaption class="who"><span class="avatar"><img src="img/testimonials/javier-ruiz-jimenez.jpg" alt="Javier Ruiz Jimenez" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Javier Ruiz Jimenez</strong><span>Exited SaaS founder, investor &amp; board advisor</span></div></figcaption>
-    </figure>
-    <figure class="quote-card reveal" style="--d:.06s">
-      <blockquote>One of the boldest and most creative professionals I've had the opportunity to collaborate with.</blockquote>
-      <figcaption class="who"><span class="avatar"><img src="img/testimonials/zainab-jalali.jpg" alt="Zainab Jalali" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Zainab Jalali</strong><span>Worked with Ghaz at Careem</span></div></figcaption>
-    </figure>
-    <figure class="quote-card reveal" style="--d:.12s">
-      <blockquote>Ghazanfar has a unique ability to communicate and connect with people.</blockquote>
-      <figcaption class="who"><span class="avatar"><img src="img/testimonials/gayle-lee.jpg" alt="Gayle Lee" width="46" height="46" loading="lazy"><span class="badge li"><i class="fa-brands fa-linkedin-in"></i></span></span><div><strong>Gayle Lee</strong><span>Mentor, Telenor Ignite</span></div></figcaption>
-    </figure>
-  </div>
-  <p class="praise-more reveal"><a href="https://www.linkedin.com/in/ghazanfar-iqbal/details/recommendations/" target="_blank" rel="noopener">All recommendations on LinkedIn <i class="fa-solid fa-arrow-up-right-from-square"></i></a></p>
-
-  <div class="reader-band">
+  <div class="reader-band book-readers">
     <div class="reader-score reveal">
       <div class="tally grad-text">9<span>/9</span></div>
       <div class="stars" aria-label="5 out of 5 stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
@@ -799,72 +867,8 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
       </figure>
     </div>
   </div>
-</section>
-
-<!-- GHAZONOMICS -->
-<div class="band band-ocean">
-<section class="section" id="ghazonomics">
-  <div class="section-label reveal">Ghazonomics</div>
-  <h2 class="section-heading reveal">Economics × Human Stories<br><span class="grad-text">× Community</span></h2>
-  <p class="section-lead reveal">
-    Every week I write about startup funding, AI, and the people behind the companies.
-    The stuff that never makes it into a pitch deck.
-  </p>
-  <div class="pillar-row">
-    <div class="pillar reveal"><i class="fa-solid fa-rocket"></i><h4>Startups &amp; VC</h4></div>
-    <div class="pillar reveal" style="--d:.05s"><i class="fa-solid fa-microchip"></i><h4>AI &amp; Tech</h4></div>
-    <div class="pillar reveal" style="--d:.1s"><i class="fa-solid fa-people-group"></i><h4>Community</h4></div>
-    <div class="pillar reveal" style="--d:.15s"><i class="fa-solid fa-chart-line"></i><h4>Economics</h4></div>
-    <div class="pillar reveal" style="--d:.2s"><i class="fa-solid fa-pen-nib"></i><h4>Personal Essays</h4></div>
   </div>
-</section>
 </div>
-
-<!-- WORK WITH ME -->
-<section class="section" id="work">
-  <div class="section-label reveal">Work With Me</div>
-  <h2 class="section-heading reveal">Ways We Can <span class="grad-text">Cross Paths</span></h2>
-  <p class="section-lead reveal">Pick whatever fits where you are right now.</p>
-  <div class="work-grid">
-    <div class="work-card featured reveal">
-      <div class="kicker">1:1 Mentorship</div>
-      <h3>An hour, just us</h3>
-      <p>Your startup, fundraising, go-to-market, entering new markets, or your next career move. You pay when you book, and the time is yours.</p>
-      <div class="price">$350<small>/ 60 min</small></div>
-      <a href="/mentorship" class="go">Book a session <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-    <div class="work-card reveal" style="--d:.06s">
-      <div class="kicker">Speaking &amp; Panels</div>
-      <h3>On your stage</h3>
-      <p>Keynotes, panel moderation and judging on startups, AI adoption and building across borders. Recent stages include the Hult Prize, Harvard's HSIL Hackathon and AI Malaysia Takeover.</p>
-      <a href="https://www.linkedin.com/in/ghazanfar-iqbal/" target="_blank" rel="noopener" class="go">Invite me to speak <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-    <div class="work-card reveal" style="--d:.12s">
-      <div class="kicker">Free · Ghazonomics</div>
-      <h3>Read along</h3>
-      <p>Weekly notes on startup funding, AI and the people behind the companies. No paywall, no pitch.</p>
-      <a href="https://www.instagram.com/ghazonomics/" target="_blank" rel="noopener" class="go">Follow Ghazonomics <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-    <div class="work-card reveal" style="--d:.18s">
-      <div class="kicker">The Book</div>
-      <h3>Bytes Beyond Borders</h3>
-      <p>Twelve chapters, twelve borders. For anyone building from the outside in.</p>
-      <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener" class="go">Get your copy <i class="fa-solid fa-arrow-right"></i></a>
-    </div>
-    <div class="work-card wide reveal" style="--d:.24s">
-      <img src="/img/guide/cover-1.jpg" alt="The Claude Content Playbook cover" class="wide-cover" loading="lazy">
-      <div class="wide-body">
-        <div class="kicker">New · PDF guide</div>
-        <h3>The Claude Content Playbook</h3>
-        <p>The playbook behind every Ghazonomics reel: how I use Claude to research the stories and the week's funding, then turn one phone clip into a finished reel, covers and captions for three apps. 15 pages, instant download.</p>
-      </div>
-      <div class="wide-buy">
-        <div class="price">$4.99<small>/ PDF</small></div>
-        <a href="/guide" class="go">Get the playbook <i class="fa-solid fa-arrow-right"></i></a>
-      </div>
-    </div>
-  </div>
-</section>
 
 <!-- CONNECT -->
 <section class="connect" id="connect">
@@ -876,6 +880,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
   <div class="social-grid reveal">
     <a href="https://www.linkedin.com/in/ghazanfar-iqbal/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-linkedin-in"></i> LinkedIn</a>
     <a href="https://www.instagram.com/ghazonomics/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-instagram"></i> @ghazonomics</a>
+    <a href="https://www.instagram.com/ghazbuilds/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-instagram"></i> @ghazbuilds</a>
     <a href="https://www.instagram.com/ghazanfar.iqbal/" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-instagram"></i> @ghazanfar.iqbal</a>
     <a href="https://www.tiktok.com/@ghazonomics" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-tiktok"></i> TikTok</a>
     <a href="https://x.com/GhazanfarIqbal" target="_blank" rel="noopener" class="social-pill"><i class="fa-brands fa-x-twitter"></i> X</a>
@@ -890,8 +895,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--node); outline-
 <footer class="footer">
   <div>© 2026 Ghazanfar Iqbal. Built with stories and stubborn optimism.</div>
   <div class="footer-links">
-    <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener">Book</a>
+    <a href="/pitchlens">Deck review</a>
     <a href="/mentorship">Mentorship</a>
+    <a href="/guide">Playbook</a>
+    <a href="https://www.amazon.com/dp/6279450023" target="_blank" rel="noopener">Book</a>
     <a href="https://www.linkedin.com/in/ghazanfar-iqbal/" target="_blank" rel="noopener">LinkedIn</a>
     <a href="#connect">Connect</a>
   </div>
